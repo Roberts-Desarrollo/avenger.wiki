@@ -1,5 +1,5 @@
 [Home](Home)
 
-## body
+[Prueba de Wiki](Prueba de Wiki)
 
 ### footer
