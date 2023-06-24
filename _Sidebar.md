@@ -1,5 +1,5 @@
 [Home](Home)
 
-[Prueba de Wiki](Prueba de Wiki)
+[Prueba de Wiki](PruebadeWiki)
 
 ### footer
